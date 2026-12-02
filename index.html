@@ -1,145 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jingdan YANG 杨静丹</title>
-<meta name="description" content="Jingdan (Aria) Yang — PhD Candidate and Speech-Language Therapist, Department of Language Science and Technology, The Hong Kong Polytechnic University.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css">
-<link rel="icon" href="assets/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="manifest" href="assets/site.webmanifest">
-<meta name="theme-color" content="#1B4568">
-<script src="assets/language.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jingdan YANG 杨静丹</title>
+  <meta name="description" content="Jingdan (Aria) Yang — PhD Candidate and Speech-Language Therapist, Department of Language Science and Technology, The Hong Kong Polytechnic University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="assets/site.webmanifest">
+  <meta name="theme-color" content="#1B4568">
+  <script src="data/profile.js" defer></script>
+  <script src="assets/app.js" defer></script>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-
-<!-- BANNER -->
-<div class="banner">
-  <img src="assets/banner.jpg" alt="">
-  <div class="banner__veil"></div>
-  <div class="banner__text">
-    <div class="banner__inner">
-      <p class="banner__title">Jingdan YANG 杨静丹</p>
-      <p class="banner__sub">PhD Candidate / Speech-Language Therapist</p>
-    </div>
+<body data-page="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="banner" id="site-banner"></div>
+  <header class="nav" id="site-nav"></header>
+  <div class="wrap layout">
+    <aside class="side" id="site-sidebar"></aside>
+    <main id="main"></main>
   </div>
-</div>
-
-<header class="nav">
-  <div class="wrap nav__inner">
-    <a class="brand" href="index.html">Jingdan YANG 杨静丹</a>
-    <nav class="navlinks" aria-label="Primary">
-      <a href="index.html" aria-current="page">Home</a>
-      <a href="research.html">Research</a>
-      <a href="clinical.html">Clinical</a>
-      <a href="teaching.html">Teaching</a>
-      <a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a>
-      <button class="language-toggle" type="button" data-language-toggle data-i18n-ignore aria-label="切换到中文" title="切换到中文" aria-pressed="false">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
-        <span data-language-label>中文</span>
-      </button>
-    </nav>
-  </div>
-</header>
-
-<div class="wrap layout">
-
-  <!-- SIDEBAR (identical on every page) -->
-  <aside class="side">
-    <div class="side__photo"><img src="assets/profile.jpg" alt="Jingdan Yang"></div>
-    <p class="side__name">Jingdan YANG 杨静丹</p>
-    <p class="side__role"><span>Speech-Language Therapist</span><br><span>PhD Candidate</span></p>
-    <p class="side__meta">Department of Language Science and Technology</p>
-    <p class="side__meta">The Hong Kong Polytechnic University</p>
-    <p class="side__meta"><a href="mailto:jingdan.yang@connect.polyu.hk">jingdan.yang@connect.polyu.hk</a></p>
-    <div class="side__links">
-      <a href="https://scholar.google.com/citations?user=TxsPEwsAAAAJ&amp;hl=en" target="_blank" rel="me noopener">Scholar</a>
-      <a href="https://orcid.org/0009-0006-5247-3266" target="_blank" rel="me noopener">ORCID</a>
-      <a href="https://www.researchgate.net/profile/Jingdan-Yang" target="_blank" rel="me noopener">ResearchGate</a>
-      <a href="https://www.linkedin.com/in/yjingdan/" target="_blank" rel="me noopener">LinkedIn</a>
-      <a href="https://www.xiaohongshu.com/user/profile/62569e41000000000d032e82" target="_blank" rel="me noopener">小红书</a>
-      <a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a>
-    </div>
-  </aside>
-
-  <!-- MAIN -->
-  <main id="main">
-
-    <section class="section">
-      <h2>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B4568" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
-        About
-      </h2>
-      <p>I am a PhD candidate in the Department of Language Science and Technology at The Hong Kong Polytechnic University and a bilingual (English/Mandarin) Speech-Language Therapist. My work bridges research and clinical practice to improve communication outcomes for Mandarin-speaking children.</p>
-      <p>My research develops and validates language assessment tools and evidence-based interventions for children with language disorders. Clinically, I have provided individual and group therapy across the lifespan, with a focus on ASD, social communication, and AAC.</p>
-    </section>
-
-    <section class="section">
-      <h2>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B4568" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>
-        Research Interests
-      </h2>
-      <div class="bubbles">
-        <span class="bubble">Speech-Language Pathology</span>
-        <span class="bubble">Child Language Disorders</span>
-        <span class="bubble">Test Development</span>
-        <span class="bubble">Language Assessment</span>
-        <span class="bubble">Intervention Science</span>
-        <span class="bubble">Implementation Research</span>
-        <span class="bubble">Developmental Language Disorder (DLD)</span>
-        <span class="bubble">Autism Spectrum Disorder (ASD)</span>
-      </div>
-    </section>
-
-    <section class="section">
-      <h2>
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B4568" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4 2 9l10 5 10-5-10-5Z"/><path d="M5 11v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/></svg>
-        Education
-      </h2>
-
-      <div class="entry">
-        <div class="entry__head">
-          <p class="entry__role entry__role--flag"><span class="entry__icon" aria-hidden="true">🇭🇰</span><span>PhD in Child Language Disorders</span></p>
-          <span class="entry__when">2024 – present</span>
-        </div>
-        <p class="entry__org">The Hong Kong Polytechnic University</p>
-        <p class="entry__desc">Thesis: <em>From Assessment to Intervention: Validating a Narrative Instrument and Evaluating Intervention Effects in Mandarin-Speaking Children</em><br>Advisors: Prof. Li Sheng, Prof. Trina Spencer (University of Kansas).</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry__head">
-          <p class="entry__role entry__role--flag"><span class="entry__icon" aria-hidden="true">🇪🇺</span><span>Erasmus Mundus Joint Master in Clinical Linguistics</span></p>
-          <span class="entry__when">2019 – 2021</span>
-        </div>
-        <p class="entry__org">University of Groningen · University of Potsdam · University of Eastern Finland</p>
-        <p class="entry__desc">Erasmus Mundus Scholarship, European Union.</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry__head">
-          <p class="entry__role entry__role--flag"><span class="entry__icon" aria-hidden="true">🇨🇳</span><span>BEd in Speech and Hearing Sciences</span></p>
-          <span class="entry__when">2015 – 2019</span>
-        </div>
-        <p class="entry__org">Beijing Language and Culture University</p>
-      </div>
-    </section>
-
-  </main>
-</div>
-
-<footer class="foot">
-  <div class="wrap foot__inner">
-    <span>© 2026 Jingdan YANG 杨静丹</span>
-    <span><a href="mailto:jingdan.yang@connect.polyu.hk">jingdan.yang@connect.polyu.hk</a></span>
-  </div>
-</footer>
-
+  <footer class="foot" id="site-footer"></footer>
 </body>
 </html>
